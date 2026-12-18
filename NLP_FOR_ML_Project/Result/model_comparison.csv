@@ -1,0 +1,4 @@
+Approach,CV macro-F1,Test accuracy,Test precision,Test recall,Test F1 (macro)
+TF-IDF + Logistic Regression,0.9046,0.9006,0.9008,0.9006,0.9006
+TF-IDF + Naive Bayes,0.8873,0.892,0.8921,0.892,0.892
+TF-IDF + Linear SVM,0.905,0.902,0.9021,0.902,0.902

@@ -1,0 +1,8 @@
+Metric,Class,Value
+Accuracy,all,0.902
+Precision,negative (0),0.9081
+Recall,negative (0),0.8942
+F1,negative (0),0.9011
+Precision,positive (1),0.8962
+Recall,positive (1),0.9098
+F1,positive (1),0.9029

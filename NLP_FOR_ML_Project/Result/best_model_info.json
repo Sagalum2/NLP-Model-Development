@@ -1,0 +1,6 @@
+{
+  "approach": "TF-IDF + Linear SVM",
+  "selection_rule": "highest CV macro-F1 on the training set",
+  "preprocessing": "D: unigrams + bigrams, keep stopwords",
+  "settings": "{'model__C': 1}"
+}

@@ -1,0 +1,5 @@
+Review,Expected,Predicted,Match
+The acting was wonderful and the story kept me excited until the very last minute.,positive,positive,yes
+I wasn't impressed at all. The plot was boring and I almost fell asleep.,negative,negative,yes
+"Not bad at all! I expected a disaster, but it turned out to be a lot of fun.",positive,negative,NO
+"It started well, but the ending was a complete waste of time.",negative,negative,yes

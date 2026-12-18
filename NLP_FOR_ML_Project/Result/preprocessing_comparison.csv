@@ -1,0 +1,5 @@
+Variant,CV accuracy,Std,CV macro-F1
+"A: unigrams, keep stopwords",0.8886,0.0059,0.8885
+"B: unigrams, naive stopword removal",0.8852,0.0045,0.8851
+"C: unigrams, stopword removal keeping negations",0.8867,0.0042,0.8867
+"D: unigrams + bigrams, keep stopwords",0.893,0.0056,0.893
